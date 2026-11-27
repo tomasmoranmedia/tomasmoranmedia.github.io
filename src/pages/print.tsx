@@ -6,12 +6,22 @@ import WorkList from '../components/workList'
 function PrintPage() {
   const articles = [
     {
+      title: "Pennsylvania Latino voters who helped elect Trump are moving away from GOP — but not warming to Democrats - Pittsburgh Post-Gazette (front page)",
+      href: "https://www.post-gazette.com/news/politics-state/2026/10/29/pennsylvania-latino-voters-midterms-trump-economy/stories/202610280047/",
+      date: "10/29/26"
+    },
+    {
+      title: "Hearing over Kilmar Ábrego García's potential deportation to Liberia is canceled - Medill News Service (includes Spanish version)",
+      href: "https://medillonthehill.medill.northwestern.edu/2026/10/hearing-over-kilmar-abrego-garcias-potential-deportation-to-liberia-is-canceled/",
+      date: "10/8/26"
+    },
+    {
       title: "Stars devoured by Pride - Prost International",
       href: "https://prostinternational.com/2026/03/26/stars-devoured-by-pride/",
       date: "3/26/26"
     },
     {
-      title: "Encendidos: Sector Latino's Passion On And Off The Pitch - Illinois Latino News Network",
+      title: "Encendidos: Sector Latino's Passion On And Off The Pitch - Illinois Latino News Network (includes Spanish version)",
       href: "https://illatinonews.com/encendidos-sector-latinos-passion-on-and-off-the-pitch/",
       date: "11/21/25"
     },
@@ -97,7 +107,7 @@ function PrintPage() {
       <WorkPageHero
         category="Print"
         title="Print"
-        description="My written work has been published by the Illinois Latino News Network, Evanston RoundTable, Inside NU and Chicagoland Soccer."
+        description="My written work has been published by the Pittsburgh Post-Gazette, Latino News Network, Evanston RoundTable and other outlets."
         imageSrc="/print/2023-finals.webp"
         imageAlt="Watching a soccer game in the booth"
       />
