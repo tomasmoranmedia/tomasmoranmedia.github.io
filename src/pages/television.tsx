@@ -32,7 +32,7 @@ function TelevisionPage() {
       date: "6/2/26"
     },
     {
-      href: "https://youtu.be/p061VAFzIbI?si=PwNYItcGKcI255-b",
+      href: "https://youtu.be/VRf3aGrJJeg?si=f6RZiKiwZHG1ZHLt",
       imageSrc: "/television/sportsnight 3.png",
       imageAlt: "Lima Costa Verde",
       title: "\"SportsNight\" Anchoring (English)",
