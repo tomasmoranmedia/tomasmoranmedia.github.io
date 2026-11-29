@@ -11,6 +11,12 @@ function RadioPage() {
 
   const obscureBallersItems = [
     {
+      href: "https://www.instagram.com/obscureballers",
+      imageSrc: "/radio/obscure_ballers_logo.webp",
+      imageAlt: "Obscure Ballers logo",
+      title: "Obscure Ballers Instagram Account",
+    },
+    {
       href: "https://youtube.com/playlist?list=PLgEoIkUdTg4Nq_3iWBsVDVPMxXJ7EbCYv",
       imageSrc: "/radio/obscure_ballers_setup.webp",
       imageAlt: "Obscure Ballers logo",
@@ -18,14 +24,8 @@ function RadioPage() {
       date: "9/7/25 - 12/7/25"
     },
     {
-      href: "https://www.instagram.com/obscureballers",
-      imageSrc: "/radio/obscure_ballers_logo.webp",
-      imageAlt: "Obscure Ballers logo",
-      title: "Obscure Ballers Instagram Account",
-    },
-    {
       href: "https://www.instagram.com/reel/Dfx6a3hvBRi/?bqrl=bTUxN3kzaHI4anJt",
-      imageSrc: "/radio/Manu Obscure Cut.png",
+      imageSrc: "/radio/Manu Obscure.png",
       imageAlt: "Obscure Ballers live show setup",
       title: "Manu Raju Office Tour (Obscure Cut)",
       date: "11/15/26"
