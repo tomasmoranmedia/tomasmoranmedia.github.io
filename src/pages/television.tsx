@@ -12,14 +12,14 @@ function TelevisionPage() {
   const studioItems = [
     {
       href: "https://www.instagram.com/reel/DffLe2JKkIQ/?jplx=MTE1eTNxZ25oZnVhZA==",
-      imageSrc: "/television/Manu.jpg",
+      imageSrc: "/television/Manu.png",
       imageAlt: "Lima Costa Verde",
       title: "\Northwestern News Network\" Manu Raju Midterm Elections Interview (English)",
       date: "11/3/26"
     },
     {
       href: "https://medillonthehill.medill.northwestern.edu/2026/11/watch-why-pennsylvania-latinos-rejecting-trump-in-2026-may-not-be-enough-for-democrats-in-2028/",
-      imageSrc: "/television/PA Latinos.jpg",
+      imageSrc: "/television/PA Latinos.png",
       imageAlt: "Lima Costa Verde",
       title: "\Medill News Service\" Why Pennsylvania Latinos rejecting Trump in 2026 may not be enough for Democrats in 2028 (English)",
       date: "11/3/26"
