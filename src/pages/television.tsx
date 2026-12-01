@@ -207,7 +207,7 @@ const Sideline = [
       <WorkPageHero
         category="Television"
         title="Television"
-        description="I'm a reporter, editor and anchor for Northwestern News Network (NNN) News and Sports. I regularly contribute to the SportsNight, Noticiero Northwestern and Northwestern News Report programs. All broadcasts are livestreamed on YouTube. As a sideline reporter, I produce standups in the field and film Northwestern basketball, football and baseball. Here are clips of my work in front of and behind the camera!"
+        description="I'm a reporter, editor and anchor for Northwestern News Network (NNN) News and Sports. I regularly contribute to the Noticiero Northwestern, Northwestern News Report and SportsNight programs. All broadcasts are livestreamed on YouTube. As a sideline reporter, I produce standups in the field and film Northwestern basketball, football and baseball. Here are clips of my work in English and Spanish!"
         imageSrc="/television/wrigley_standup.webp"
         imageAlt="Television standup at Wrigley Field"
       />
