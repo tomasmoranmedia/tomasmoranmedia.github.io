@@ -25,10 +25,17 @@ function TelevisionPage() {
       date: "11/3/26"
     },
     {
+      href: "https://www.instagram.com/reel/DeXh3c4Pg0C/?lqvp=bjVpaXhlZ2NuOXJn",
+      imageSrc: "/television/PA Latinos.png",
+      imageAlt: "Lima Costa Verde",
+      title: "\"Noticiero Northwestern\" Candidatos Congresionales Latinos de Illinois (Español)",
+      date: "11/3/26"
+    },
+    {
       href: "https://www.instagram.com/reel/DZdaaGTPFPg/?igsh=MWtiYzJkajAwOHFtMQ==&igsi=MWtiYzJkajAwOHFtMQ==",
       imageSrc: "/television/edgewater.heic",
       imageAlt: "Lima Costa Verde",
-      title: "\"Noticiero Northwestern\" Edgewater Castle FC Explainer (Spanish)",
+      title: "\"Noticiero Northwestern\" Edgewater Castle FC Informe (Español)",
       date: "6/2/26"
     },
     {
@@ -42,14 +49,14 @@ function TelevisionPage() {
       href: "https://www.instagram.com/reel/DYpuFjzJr20/?igsh=MXVjMHZjeGdwam5pYw==",
       imageSrc: "/television/ballet folklorico 3.png",
       imageAlt: "Lima Costa Verde",
-      title: "\"Noticiero Northwestern\" Ballet Folklórico Package (Spanish)",
+      title: "\"Noticiero Northwestern\" Ballet Folklórico Reportaje (Español)",
       date: "5/19/26"
     },
     {
       href: "https://www.instagram.com/reel/DYVfw02u3kl/?hvrq=emQ5aTZlZml3MmYz",
       imageSrc: "/television/chicaskis 7.png",
       imageAlt: "Lima Costa Verde",
-      title: "\"Noticiero Northwestern\" Chicago Peruvian Run Club Package (Spanish)",
+      title: "\"Noticiero Northwestern\" Los Chicaskis Reportajer (Español)",
       date: "5/12/26"
     },
     {
@@ -70,14 +77,14 @@ function TelevisionPage() {
       href: "https://youtu.be/1h0i6PpE4gM?si=xlZVMJqEs4Zn7DEn",
       imageSrc: "/television/Television_ Noticiero 3.PNG",
       imageAlt: "Lima Costa Verde",
-      title: "\"Noticiero Northwestern\" Anchoring (Spanish)",
+      title: "\"Noticiero Northwestern\" Locución (Español)",
       date: "4/14/26"
     },
     {
       href: "https://youtu.be/nBXjpn6dn7M?si=JIoIHfTP8WaHkeEC",
       imageSrc: "/television/Television_ Noticiero 2.JPG",
       imageAlt: "Lima Costa Verde",
-      title: "\"Noticiero Northwestern\" Anchoring (Spanish)",
+      title: "\"Noticiero Northwestern\" Locución (Español)",
       date: "4/7/26"
     },
     {
@@ -98,14 +105,14 @@ function TelevisionPage() {
       href: "https://drive.google.com/file/d/1C73yh56cpyNcX1QjrYyW7RgKnwFFi9SE/view",
       imageSrc: "/television/costa verde.heic",
       imageAlt: "Lima Costa Verde",
-      title: "\"Noticiero Northwestern\" Keenan Fitzmorris in Peru Package (Spanish)",
+      title: "\"Noticiero Northwestern\" Keenan Fitzmorris en Perú Reportaje (Español)",
       date: "2/3/26"
     },
     {
       href: "https://drive.google.com/file/d/1-OioAaqjvQN9YNYeUVnN3Mvkf5GDo4Vd/view?usp=sharing",
       imageSrc: "/television/noticiero_northwestern.webp",
       imageAlt: "Noticiero Northwestern set",
-      title: "\"Noticiero Northwestern\" Bad Bunny Super Bowl Explainer (Spanish)",
+      title: "\"Noticiero Northwestern\" Bad Bunny en el Super Bowl Informe (Español)",
       date: "2/3/26"
     },
     {
@@ -126,7 +133,7 @@ function TelevisionPage() {
       href: "https://www.instagram.com/reel/DO95Us8DKlj",
       imageSrc: "/television/espn_ahora_o_nunca_new.jpg",
       imageAlt: "Appearance on ESPN Ahora o Nunca",
-      title: "Appearance on ESPN's \"Ahora o Nunca\" (Spanish)",
+      title: "Apariencia on \"Ahora o Nunca\" de ESPN (Español)",
       date: "7/10/25"
     },
     {
