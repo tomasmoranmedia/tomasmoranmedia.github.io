@@ -16,6 +16,20 @@ function SocialMediaPage() {
       title: "My Instagram Account @tomasmoranmedia"
     },
     {
+      href: "https://www.instagram.com/reel/DfSGJRmy27Y/?fqnt=eWMxY3I3bnd1ZWhu",
+      imageSrc: "/social/Allentown.cr2",
+      imageAlt: "Chicago Fire FC Sector Latino interviews",
+      title: "Pennsylvania Latinos Clip (English)",
+      date: "11/3/26"
+    },
+    {
+      href: "https://www.instagram.com/reel/DeSG-h8JoUi/?gwpx=cjc3OHprMnY5cHBz",
+      imageSrc: "/social/Pachar.heic",
+      imageAlt: "Chicago Fire FC Sector Latino interviews",
+      title: "Pachar (Valle Sagrado de los Incas) Reportaje (English)",
+      date: "10/24/26"
+    },
+    {
       href: "https://www.instagram.com/reel/DeSG-h8JoUi/?gwpx=cjc3OHprMnY5cHBz",
       imageSrc: "/social/Kilmar.png",
       imageAlt: "Chicago Fire FC Sector Latino interviews",
