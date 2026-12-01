@@ -16,6 +16,13 @@ function SocialMediaPage() {
       title: "My Instagram Account @tomasmoranmedia"
     },
     {
+      href: "https://www.instagram.com/reel/DeSG-h8JoUi/?gwpx=cjc3OHprMnY5cHBz",
+      imageSrc: "/social/Kilmar.png",
+      imageAlt: "Chicago Fire FC Sector Latino interviews",
+      title: "Kilmar Ábrego García Social Media Package (English)",
+      date: "10/9/26"
+    },
+    {
       href: "https://www.instagram.com/reel/DZRQumiM3kz/?igsh=MW1hMHMwZjBqZGIxNg==&igsi=MW1hMHMwZjBqZGIxNg==",
       imageSrc: "/social/rooks.png",
       imageAlt: "Chicago Fire FC Sector Latino interviews",
