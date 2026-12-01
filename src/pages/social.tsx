@@ -120,7 +120,7 @@ function SocialMediaPage() {
       date: "9/23/25"
     },
     {
-      title: "Fútbol Masculino: La Previa del Northwestern - Rutgers (Español)",
+      title: "Fútbol Masculino: La previa del Northwestern - Rutgers (Español)",
       href: "https://www.instagram.com/reel/DOzTr23DCdL",
       date: "9/19/25"
     }
