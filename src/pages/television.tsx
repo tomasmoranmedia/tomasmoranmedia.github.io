@@ -35,7 +35,7 @@ function TelevisionPage() {
       href: "https://www.instagram.com/reel/DZdaaGTPFPg/?igsh=MWtiYzJkajAwOHFtMQ==&igsi=MWtiYzJkajAwOHFtMQ==",
       imageSrc: "/television/edgewater.heic",
       imageAlt: "Lima Costa Verde",
-      title: "\"Noticiero Northwestern\" Edgewater Castle FC Informe (Español)",
+      title: "\"Noticiero Northwestern\" Informe del Edgewater Castle FC (Español)",
       date: "6/2/26"
     },
     {
@@ -49,14 +49,14 @@ function TelevisionPage() {
       href: "https://www.instagram.com/reel/DYpuFjzJr20/?igsh=MXVjMHZjeGdwam5pYw==",
       imageSrc: "/television/ballet folklorico 3.png",
       imageAlt: "Lima Costa Verde",
-      title: "\"Noticiero Northwestern\" Ballet Folklórico Reportaje (Español)",
+      title: "\"Noticiero Northwestern\" Reportaje de Ballet Folklórico (Español)",
       date: "5/19/26"
     },
     {
       href: "https://www.instagram.com/reel/DYVfw02u3kl/?hvrq=emQ5aTZlZml3MmYz",
       imageSrc: "/television/chicaskis 7.png",
       imageAlt: "Lima Costa Verde",
-      title: "\"Noticiero Northwestern\" Los Chicaskis Reportajer (Español)",
+      title: "\"Noticiero Northwestern\" Reportaje de Los Chicaskis (Español)",
       date: "5/12/26"
     },
     {
@@ -105,14 +105,14 @@ function TelevisionPage() {
       href: "https://drive.google.com/file/d/1C73yh56cpyNcX1QjrYyW7RgKnwFFi9SE/view",
       imageSrc: "/television/costa verde.heic",
       imageAlt: "Lima Costa Verde",
-      title: "\"Noticiero Northwestern\" Keenan Fitzmorris en Perú Reportaje (Español)",
+      title: "\"Noticiero Northwestern\" Reportaje de Keenan Fitzmorris en Perú (Español)",
       date: "2/3/26"
     },
     {
       href: "https://drive.google.com/file/d/1-OioAaqjvQN9YNYeUVnN3Mvkf5GDo4Vd/view?usp=sharing",
       imageSrc: "/television/noticiero_northwestern.webp",
       imageAlt: "Noticiero Northwestern set",
-      title: "\"Noticiero Northwestern\" Bad Bunny en el Super Bowl Informe (Español)",
+      title: "\"Noticiero Northwestern\" Informe de Bad Bunny en el Super Bowl (Español)",
       date: "2/3/26"
     },
     {
