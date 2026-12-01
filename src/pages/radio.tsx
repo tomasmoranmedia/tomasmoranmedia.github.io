@@ -44,17 +44,17 @@ function RadioPage() {
       date: "10/16/25"
     },
     {
-      title: "Women's Soccer: Northwestern vs #23 Ohio State Broadcast Clip (Spanish)",
+      title: "Fútbol Femenino: Northwestern vs #23 Ohio State Clip de Transmisión (Español)",
       href: "https://www.instagram.com/reel/DPE2b0qiQvd/?igsh=MXM2Y3R2ejJzaTNqcg==",
       date: "9/25/25"
     },
     {
-      title: "WNUR Sports Call of the Week - Men's Soccer: Northwestern vs Rutgers (Spanish)",
+      title: "WNUR Sports Narración de la Semana (Call of the Week) - Fútbol Masculino: Northwestern vs Rutgers (Spanish)",
       href: "https://www.instagram.com/reel/DO487_LjEqe/?igsh=cG80b2E0OWdpMmhq",
       date: "9/21/25"
     },
     {
-      title: "Men's Soccer: Northwestern vs Rutgers Broadcast Clip (Spanish)",
+      title: "Fútbol Masculino: Northwestern vs Rutgers Clip de Transmisión (Español)",
       href: "https://www.instagram.com/reel/DO1mdHqEmmY",
       date: "9/19/25"
     }
@@ -65,7 +65,7 @@ function RadioPage() {
       <WorkPageHero
         category="Radio"
         title="Radio"
-        description={"At WNUR Sports, I have the opportunity of live broadcasting Northwestern soccer, basketball, volleyball, lacrosse, football, softball and baseball. As a student intern at 98.3FM The Life, I connect with the Lake County community through high school basketball and football broadcasts and hosting the \"Swamp Ratt\" college sports segment on the \"Sports Corner\" Saturday morning show. Highlights beyond Evanston include trips to the United Center, Wintrust Arena, Simon Skjodt Assembly Hall and Hagan Arena in Philadelphia covering NU basketball with WNUR Sports; as well as broadcasting the 2025 IHSA Final Four from State Farm Center with 98.3FM The Life!"}
+        description={"At WNUR Sports, I have the opportunity to live broadcast Northwestern soccer, basketball, volleyball, lacrosse, football, softball and baseball. As a student intern at 98.3FM The Life, I connect with the Lake County community through high school basketball and football broadcasts and hosting the \"Swamp Ratt\" college sports segment on the \"Sports Corner\" Saturday morning show. Highlights beyond Evanston include trips to the United Center, Wintrust Arena, Simon Skjodt Assembly Hall and Hagan Arena in Philadelphia covering NU basketball with WNUR Sports; as well as broadcasting the 2025 IHSA Final Four from State Farm Center with 98.3FM The Life!"}
         imageSrc="/radio/soccer_broadcast.webp"
         imageAlt="Calling a Northwestern soccer match"
       />
