@@ -214,7 +214,7 @@ const Sideline = [
       <WorkPageHero
         category="Television"
         title="Television"
-        description="I'm a reporter, editor and anchor for Northwestern News Network (NNN) News and Sports. I regularly contribute to the Noticiero Northwestern, Northwestern News Report and SportsNight programs. All broadcasts are livestreamed on YouTube. As a sideline reporter, I produce standups in the field and film Northwestern basketball, football and baseball. Here are clips of my work in English and Spanish!"
+        description="I'm a reporter, editor and anchor for the Medill News Service and Northwestern News Network (NNN) News and Sports. Currently, I'm a politics reporter on Capitol Hill and covered the 2026 midterm elections from Pennsylvania. Back on campus, I regularly contribute to the Noticiero Northwestern, Northwestern News Report and SportsNight programs. All broadcasts are livestreamed on YouTube. As a sideline reporter, I produce standups in the field and film Northwestern basketball, football and baseball. Here are clips of my work in English and Spanish!"
         imageSrc="/television/wrigley_standup.webp"
         imageAlt="Television standup at Wrigley Field"
       />
