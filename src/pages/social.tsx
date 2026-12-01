@@ -33,7 +33,7 @@ function SocialMediaPage() {
       href: "https://www.instagram.com/reel/DeSG-h8JoUi/?gwpx=cjc3OHprMnY5cHBz",
       imageSrc: "/social/Kilmar.png",
       imageAlt: "Chicago Fire FC Sector Latino interviews",
-      title: "Kilmar Ábrego García Social Media Package (English)",
+      title: "Medill News Service Kilmar Ábrego García Social Media Package (English)",
       date: "10/9/26"
     },
     {
