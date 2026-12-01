@@ -19,14 +19,14 @@ function SocialMediaPage() {
       href: "https://www.instagram.com/reel/DfSGJRmy27Y/?fqnt=eWMxY3I3bnd1ZWhu",
       imageSrc: "/social/Allentown.cr2",
       imageAlt: "Chicago Fire FC Sector Latino interviews",
-      title: "Pennsylvania Latinos Clip (English)",
+      title: "Medill News Service Pennsylvania Latinos Reel (English)",
       date: "11/3/26"
     },
     {
       href: "https://www.instagram.com/reel/DeSG-h8JoUi/?gwpx=cjc3OHprMnY5cHBz",
       imageSrc: "/social/Pachar.heic",
       imageAlt: "Chicago Fire FC Sector Latino interviews",
-      title: "Pachar (Valle Sagrado de los Incas) Reportaje (English)",
+      title: "Rportaje de Pachar, en el Valle Sagrado de los Incas Reportaje (Español)",
       date: "10/24/26"
     },
     {
@@ -68,7 +68,7 @@ function SocialMediaPage() {
       href: "https://www.instagram.com/reel/DPj97HJis6i/",
       imageSrc: "/social/football_field.heic",
       imageAlt: "Interview with Rafael Ponce de Leon",
-      title: "NNN News Latino Alumni Homecoming Tailgate Social Media Package (Spanish)",
+      title: "Noticiero Northwestern Reportaje del Tailgate de Homecoming de los Exalumnos Latinos (Español)",
       date: "10/8/25"
     }
   ]
@@ -80,7 +80,7 @@ function SocialMediaPage() {
       date: "5/5/26"
     },
     {
-      title: "Micaela Rivera Profile (Spanish)",
+      title: "Perfil de Micaela Rivera (Español)",
       href: "https://www.instagram.com/reel/DXxr6zmMLoJ/?igsh=ejJxbXkzbGN6NWdy",
       date: "4/30/26"
     },
@@ -90,7 +90,7 @@ function SocialMediaPage() {
       date: "3/2/26"
     },
     {
-      title: "NNN News Chicago Stars in Evanston Social Media Package (Spanish)",
+      title: "Noticiero Northwestern Reportaje de las Chicago Stars en Evanston (Español)",
       href: "https://www.instagram.com/reel/DVPIj-mDnl1/?igsh=MTZjYTNybDkzcDhteQ%3D%3D",
       date: "2/26/26"
     },
@@ -105,7 +105,7 @@ function SocialMediaPage() {
       date: "10/31/25"
     },
     {
-      title: "Chicago Fire Color Commentator Teresa Limon Interview (Spanish)",
+      title: "Entrevista a la comentarista del Chicago Fire Teresa Limon (Español)",
       href: "https://www.instagram.com/reel/DP5CQvoDNcc",
       date: "10/16/25"
     },
@@ -120,7 +120,7 @@ function SocialMediaPage() {
       date: "9/23/25"
     },
     {
-      title: "Men's Soccer: Northwestern vs Rutgers Preview (Spanish)",
+      title: "Fútbol Masculino: La Previa del Northwestern - Rutgers (Español)",
       href: "https://www.instagram.com/reel/DOzTr23DCdL",
       date: "9/19/25"
     }
