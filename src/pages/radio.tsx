@@ -49,7 +49,7 @@ function RadioPage() {
       date: "9/25/25"
     },
     {
-      title: "WNUR Sports Narración de la Semana (Call of the Week) - Fútbol Masculino: Northwestern vs Rutgers (Spanish)",
+      title: "WNUR Sports Narración de la Semana (Call of the Week) - Fútbol Masculino: Northwestern vs Rutgers (Español)",
       href: "https://www.instagram.com/reel/DO487_LjEqe/?igsh=cG80b2E0OWdpMmhq",
       date: "9/21/25"
     },
