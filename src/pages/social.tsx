@@ -26,7 +26,7 @@ function SocialMediaPage() {
       href: "https://www.instagram.com/reel/De4z01hhdJ7/?cnvx=MXZqaGx3YXMydnljeg==",
       imageSrc: "/social/Pachar.heic",
       imageAlt: "Chicago Fire FC Sector Latino interviews",
-      title: "Rportaje de Pachar, en el Valle Sagrado de los Incas (Español)",
+      title: "Reportaje de Pachar, en el Valle Sagrado de los Incas (Español)",
       date: "10/24/26"
     },
     {
