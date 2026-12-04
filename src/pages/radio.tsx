@@ -81,7 +81,7 @@ function RadioPage() {
 
       <WorkSection 
         title="Obscure Ballers"
-        description="I co-host Obscure Ballers, a live WNUR Sports talk show. It was broadcast on radio and YouTube every Sunday for its 14-week run in the fall of 2025 and returned as the SportsVoice After Dark podcast in the spring of 2026. Here are the program's episodes and social media account!"
+        description="I co-host Obscure Ballers, a live WNUR Sports talk show. It was broadcast on radio and YouTube every Sunday for its 14-week run in the fall of 2025 and has returned as the SportsVoice After Dark podcast since the spring of 2026. Here are the program's episodes and social media account!"
       >
         <div className="television-grid">
           {obscureBallersItems.map((item, index) => (
