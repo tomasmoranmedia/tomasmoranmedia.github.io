@@ -52,7 +52,7 @@ function PrintPage() {
     },
     {
       title: "In first season, NU's temporary football stadium mostly a big hit - Evanston RoundTable",
-      href: "https://evanstonroundtable.com/2024/11/24/in-first-season-nus-temporary-football-stadium-mostly-a-big-hit/",
+      href: "https://evanstonroundtable.com/2024/11/24/in-first-season-nus-temporary-football-stadium-mostly-a-hit/",
       date: "11/24/24"
     },
     {
