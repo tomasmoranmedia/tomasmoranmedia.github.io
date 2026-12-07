@@ -82,7 +82,7 @@ function PrintPage() {
     },
     {
       title: "Feature story: Wheaton Warrenville South finds soccer sanctuary in Tiger Den - Chicagoland Soccer",
-      href: "https://www.chicagolandsoccer.org/news_article/show/1272569",
+      href: "https://www.chicagolandsoccer.org/news_article/show/1290043-feature-story-wheaton-warrenville-south-finds-soccer-sanctuary-in-tiger-den",
       date: "11/1/23"
     },
     {
