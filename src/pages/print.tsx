@@ -6,12 +6,17 @@ import WorkList from '../components/workList'
 function PrintPage() {
   const articles = [
     {
+      title: "Hispanics shift Catholic vote blue in 2026 - Medill News Service",
+      href: "https://medillonthehill.medill.northwestern.edu/2026/12/hispanics-shift-catholic-vote-blue-in-2026/",
+      date: "12/7/26"
+    },
+    {
       title: "Pennsylvania Latino voters who helped elect Trump are moving away from GOP — but not warming to Democrats - Pittsburgh Post-Gazette      (front page)",
       href: "https://www.post-gazette.com/news/politics-state/2026/10/29/pennsylvania-latino-voters-midterms-trump-economy/stories/202610280047/",
       date: "10/29/26"
     },
     {
-      title: "Hearing over Kilmar Ábrego García's potential deportation to Liberia is canceled - Medill News Service (includes Spanish version)",
+      title: "Hearing over Kilmar Ábrego García's potential deportation to Liberia is canceled - Medill News Service (incluye versión en español)",
       href: "https://medillonthehill.medill.northwestern.edu/2026/10/hearing-over-kilmar-abrego-garcias-potential-deportation-to-liberia-is-canceled/",
       date: "10/8/26"
     },
@@ -21,7 +26,7 @@ function PrintPage() {
       date: "3/26/26"
     },
     {
-      title: "Encendidos: Sector Latino's Passion On And Off The Pitch - Illinois Latino News Network (includes Spanish version)",
+      title: "Encendidos: Sector Latino's Passion On And Off The Pitch - Illinois Latino News Network (incluye versión en español)",
       href: "https://illatinonews.com/encendidos-sector-latinos-passion-on-and-off-the-pitch/",
       date: "11/21/25"
     },
