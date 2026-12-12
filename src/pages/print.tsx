@@ -6,12 +6,22 @@ import WorkList from '../components/workList'
 function PrintPage() {
   const articles = [
     {
+      title: "Justices split over due process for third-country deportations - Medill News Service",
+      href: "https://medillonthehill.medill.northwestern.edu/2026/12/justices-split-over-due-process-for-third-country-deportations/",
+      date: "12/10/26"
+    },
+    {
+      title: "Top Republican senators say they'd welcome John Fetterman into the GOP - Pittsburgh Post-Gazette",
+      href: "https://www.post-gazette.com/politics/national/fetterman-republican-democratic-primary-6MIYBNBIRZCC3AH7TQQI233754/",
+      date: "12/10/26"
+    },
+    {
       title: "Hispanics shift Catholic vote blue in 2026 - Medill News Service",
       href: "https://medillonthehill.medill.northwestern.edu/2026/12/hispanics-shift-catholic-vote-blue-in-2026/",
       date: "12/7/26"
     },
     {
-      title: "Pennsylvania Latino voters who helped elect Trump are moving away from GOP — but not warming to Democrats - Pittsburgh Post-Gazette      (front page)",
+      title: "Pennsylvania Latino voters who helped elect Trump are moving away from GOP — but not warming to Democrats - Pittsburgh Post-Gazette (front page)",
       href: "https://www.post-gazette.com/news/politics-state/2026/10/29/pennsylvania-latino-voters-midterms-trump-economy/stories/202610280047/",
       date: "10/29/26"
     },
