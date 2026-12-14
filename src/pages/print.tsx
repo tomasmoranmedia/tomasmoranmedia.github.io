@@ -122,7 +122,7 @@ function PrintPage() {
       <WorkPageHero
         category="Print"
         title="Print"
-        description="My written work has been published by the Pittsburgh Post-Gazette, Latino News Network, Evanston RoundTable and other outlets."
+        description="My written work has been published by the Pittsburgh Post-Gazette, Latino News Network, Evanston RoundTable and other outlets!"
         imageSrc="/print/2023-finals.webp"
         imageAlt="Watching a soccer game in the booth"
       />
