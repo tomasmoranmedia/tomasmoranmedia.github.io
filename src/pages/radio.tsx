@@ -34,17 +34,17 @@ function RadioPage() {
 
   const highlights = [
     {
-      title: "Men's Basketball: Northwestern at DePaul Broadcast Clip (English)",
+      title: "WNUR Sports Men's Basketball: Northwestern at DePaul Broadcast Clip (English)",
       href: "https://www.instagram.com/reel/DRF9b1zkrDV/",
       date: "11/14/25"
     },
     {
-      title: "Women's Soccer: Northwestern vs Illinois Broadcast Clip (English)",
+      title: "WNUR Sports Women's Soccer: Northwestern vs Illinois Broadcast Clip (English)",
       href: "https://www.instagram.com/reel/DP6pWjpjVPJ/",
       date: "10/16/25"
     },
     {
-      title: "Fútbol Femenino: Northwestern vs #23 Ohio State Clip de Transmisión (Español)",
+      title: "WNUR Deportes Fútbol Femenino: Northwestern vs #23 Ohio State Clip de Transmisión (Español)",
       href: "https://www.instagram.com/reel/DPE2b0qiQvd/?igsh=MXM2Y3R2ejJzaTNqcg==",
       date: "9/25/25"
     },
@@ -59,12 +59,12 @@ function RadioPage() {
       date: "9/23/25"
     },
     {
-      title: "WNUR Sports Narración de la Semana (Call of the Week) - Fútbol Masculino: Northwestern vs Rutgers (Español)",
+      title: "WNUR Deportes Narración de la Semana (Call of the Week) - Fútbol Masculino: Northwestern vs Rutgers (Español)",
       href: "https://www.instagram.com/reel/DO487_LjEqe/?igsh=cG80b2E0OWdpMmhq",
       date: "9/21/25"
     },
     {
-      title: "Fútbol Masculino: Northwestern vs Rutgers Clip de Transmisión (Español)",
+      title: "WNUR Deportes Fútbol Masculino: Northwestern vs Rutgers Clip de Transmisión (Español)",
       href: "https://www.instagram.com/reel/DO1mdHqEmmY",
       date: "9/19/25"
     }
