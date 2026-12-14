@@ -11,7 +11,7 @@ function DocumentaryPage() {
       date: "12/13/25"
     },
     {
-      title: "Dinosaurios Guard Chiki Villalobos Interview (Spanish)",
+      title: "Entrevista a Chiki Villalobos, armador de Dinosaurios (Español)",
       href: "https://www.instagram.com/reel/DSLr_2GErFi",
       date: "12/12/25"
     },
@@ -21,12 +21,12 @@ function DocumentaryPage() {
       date: "12/9/25"
     },
     {
-      title: "La Liga de Basket de Lima Finals Game 1 Preview (Spanish)",
+      title: "La Previa del Juego 1 de las Finales de La Liga de Basket de Lima (Español)",
       href: "https://www.instagram.com/reel/DSDhqv-EpGj",
       date: "12/9/25"
     },
     {
-      title: "La Liga de Basket de Lima Semifinals Preview (Spanish)",
+      title: "La Previa de las Seminfinales de La Liga de Basket de Lima (Español)",
       href: "https://www.instagram.com/reel/DR8VYjkDN-D",
       date: "12/6/25"
     }
