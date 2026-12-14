@@ -110,16 +110,6 @@ function SocialMediaPage() {
       date: "10/16/25"
     },
     {
-      title: "Obscure Ballers Peru 1975 Copa America Final Reel Part 2 (English)",
-      href: "https://www.instagram.com/reel/DO9AZjEEZYT/?igsh=MXVkbmU1cnZyeTZuZQ%3D%3D",
-      date: "9/23/25"
-    },
-    {
-      title: "Obscure Ballers Peru 1975 Copa America Final Reel Part 1 (English)",
-      href: "https://www.instagram.com/reel/DO8_yKeEdT6/?igsh=dHA5cjlvOGpjNTV2",
-      date: "9/23/25"
-    },
-    {
       title: "La previa del Northwestern - Rutgers (Español)",
       href: "https://www.instagram.com/reel/DOzTr23DCdL",
       date: "9/19/25"
