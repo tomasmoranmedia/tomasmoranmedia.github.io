@@ -29,7 +29,7 @@ function TelevisionPage() {
       imageSrc: "/television/Capitol Dome.heic",
       imageAlt: "Lima Costa Verde",
       title: "\"Noticiero Northwestern\" Informe de los Candidatos Congresionales Latinos de Illinois (Español)",
-      date: "11/3/26"
+      date: "10/6/26"
     },
     {
       href: "https://www.instagram.com/reel/DZdaaGTPFPg/?igsh=MWtiYzJkajAwOHFtMQ==&igsi=MWtiYzJkajAwOHFtMQ==",
