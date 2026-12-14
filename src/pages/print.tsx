@@ -21,7 +21,7 @@ function PrintPage() {
       date: "12/7/26"
     },
     {
-      title: "Pennsylvania Latino voters who helped elect Trump are moving away from GOP — but not warming to Democrats - Pittsburgh Post-Gazette (front page)",
+      title: "Pennsylvania Latino voters who helped elect Trump are moving away from GOP — but not warming to Democrats - Pittsburgh Post-Gazette",
       href: "https://www.post-gazette.com/news/politics-state/2026/10/29/pennsylvania-latino-voters-midterms-trump-economy/stories/202610280047/",
       date: "10/29/26"
     },
