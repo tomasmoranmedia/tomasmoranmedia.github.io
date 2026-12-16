@@ -16,6 +16,27 @@ function SocialMediaPage() {
       title: "My Instagram Account @tomasmoranmedia"
     },
     {
+      href: "https://www.instagram.com/reel/Dg31l3rydM1/?fqnt=MWxsbHhwbG5yYWt0bw==",
+      imageSrc: "/social/Haley Stevens.png",
+      imageAlt: "Chicago Fire FC Sector Latino interviews",
+      title: "Medill News Service Haley Stevens Interview (English)",
+      date: "12/12/26"
+    },
+    {
+      href: "https://www.instagram.com/reel/Dg3PQ_stoBg/?evlk=eHR3NnBsNGs0cmtl",
+      imageSrc: "/social/Catholic.png",
+      imageAlt: "Chicago Fire FC Sector Latino interviews",
+      title: "Medill News Service Los Latinos impulsan el Voto Católico Informe (Español)",
+      date: "12/12/26"
+    },
+    {
+      href: "https://www.instagram.com/reel/Dgvd08sTlDu/?knvt=eG9sdG92Ymhyc2Jz",
+      imageSrc: "/social/Catholic.png",
+      imageAlt: "Chicago Fire FC Sector Latino interviews",
+      title: "Medill News Service Hispanics shift Catholic Vote Reel (English)",
+      date: "12/9/26"
+    },
+    {
       href: "https://www.instagram.com/reel/DfSGJRmy27Y/?fqnt=eWMxY3I3bnd1ZWhu",
       imageSrc: "/social/Allentown.cr2",
       imageAlt: "Chicago Fire FC Sector Latino interviews",
