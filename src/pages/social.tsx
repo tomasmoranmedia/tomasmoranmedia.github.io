@@ -26,14 +26,14 @@ function SocialMediaPage() {
       href: "https://www.instagram.com/reel/Dg3PQ_stoBg/?evlk=eHR3NnBsNGs0cmtl",
       imageSrc: "/social/Catholic.png",
       imageAlt: "Chicago Fire FC Sector Latino interviews",
-      title: "Medill News Service Los Latinos impulsan el Voto Católico Informe (Español)",
+      title: "Medill News Service Informe de los Latinos impulsando el Voto Católico (Español)",
       date: "12/12/26"
     },
     {
       href: "https://www.instagram.com/reel/Dgvd08sTlDu/?knvt=eG9sdG92Ymhyc2Jz",
       imageSrc: "/social/Catholic.png",
       imageAlt: "Chicago Fire FC Sector Latino interviews",
-      title: "Medill News Service Hispanics shift Catholic Vote Reel (English)",
+      title: "Medill News Service Hispanics shift Catholic Vote Social Media Package (English)",
       date: "12/9/26"
     },
     {
@@ -89,7 +89,7 @@ function SocialMediaPage() {
       href: "https://www.instagram.com/reel/DPj97HJis6i/",
       imageSrc: "/social/football_field.heic",
       imageAlt: "Interview with Rafael Ponce de Leon",
-      title: "Noticiero Northwestern Reportaje del Tailgate de Homecoming de los Exalumnos Latinos (Español)",
+      title: "Noticiero Northwestern Informe del Homecoming de los Exalumnos Latinos (Español)",
       date: "10/8/25"
     }
   ]
